@@ -9,9 +9,9 @@
     (source #f)
     (build-system #f)
     (inputs
-     (list python2-dbus)) ; <--- ICI : On crée la dépendance vers le paquet déprécié
+     (list python-curio)) ; <--- ICI : On crée la dépendance vers le paquet déprécié
     (synopsis "Un paquet pour tester le script de détection")
-    (description "Ce paquet devrait être détecté comme 'Impact' car il utilise python2-dbus.")
+    (description "Ce paquet devrait être détecté comme 'Impact' car il utilise python-curio.")
     (home-page "https://example.org")
     (license #f)))
 
